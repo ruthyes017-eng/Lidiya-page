@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SIGN UP SECTION -->
+    <div id="signup-page" class="card">
+        <h2>Create Account</h2>
+        <p>Join Lidiya Community </p>
+        <form id="signup-form">
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" id="reg-name" placeholder="Enter your name" required>
+            </div>
+            <div class="input-group">
+                <label>Email </label>
+                <input type="text" id="reg-name" placeholder="Enter your Email" required>
+            </div>
+            <div class="input-group">
+                <label>Username</label>
+                <input type="text" id="reg-user" placeholder="Choose a username" required>
+            </div>
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" id="reg-pass" placeholder="Create a password" required>
+            </div>
+            <button type="submit">Sign Up</button>
+        </form>
+        <p class="link-text">Already have an account? <a href="#" onclick="showPage('login-page')">Login</a></p>
+    </div>
+
+    <!-- LOGIN SECTION -->
+    <div id="login-page" class="card hidden">
+        <h2>Login</h2>
+        <p>Welcome back! Please login</p>
+        <form id="login-form">
+            <div class="input-group">
+                <label>Username</label>
+                <input type="text" id="login-user" placeholder="Username" required>
+            </div>
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" id="login-pass" placeholder="Password" required>
+            </div>
+            <button type="submit">Login</button>
+            <p id="login-error" class="error-msg">Invalid credentials!</p>
+        </form>
+        <p class="link-text">New here? <a href="#" onclick="showPage('signup-page')">Sign up</a></p>
+    </div>
+
+    <!-- WELCOME SECTION -->
+    <div id="welcome-page" class="card hidden">
+        <h1 id="welcome-text">Welcome!</h1>
+        <p>You have unlocked the dashboard.</p>
+        <button onclick="logout()">Logout</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
